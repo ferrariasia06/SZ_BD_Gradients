@@ -1,11 +1,3 @@
-# Minimum versions the pipeline was developed against (Python 3.10).
-# These are floors, not the exact versions used for the published results.
-#
-# To record the exact environment, run this in the environment that produced
-# the results and commit the output alongside this file:
-#
-#     pip freeze > requirements-lock.txt
-#
 numpy>=1.24
 pandas>=2.0
 scipy>=1.10
