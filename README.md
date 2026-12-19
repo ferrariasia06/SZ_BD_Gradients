@@ -1,4 +1,4 @@
-# Cortical gradients across the schizophrenia–bipolar spectrum — analysis code
+# Cortical gradients across the schizophrenia–bipolar spectrum 
 
 Analysis code for *Categorical and Dimensional Alterations Along Two Principal Cortical
 Gradient Axes Across the Schizophrenia–Bipolar Spectrum* (Ferrari et al., manuscript, under review in *Schizophrenia Bulletin*).
