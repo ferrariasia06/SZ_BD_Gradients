@@ -21,7 +21,7 @@ Gradient Axes Across the Schizophrenia–Bipolar Spectrum* (Ferrari et al., manu
 
 ## Scripts
 
-### Stage 1 — discovery analysis (UCLA CNP)
+### Stage 1: discovery analysis (UCLA CNP)
 
 | Script | Produces |
 |---|---|
@@ -35,7 +35,7 @@ Gradient Axes Across the Schizophrenia–Bipolar Spectrum* (Ferrari et al., manu
 | `08_sensitivity.py` | contrasts refitted with FD, DVARS and clinical confounds covaried |
 | `09_figures.py` | Stage 1 manuscript figures | — |
 
-### Stage 2 — PLS-C 
+### Stage 2: PLS-C 
 
 | Script | Produces | 
 |---|---|
@@ -47,7 +47,7 @@ Gradient Axes Across the Schizophrenia–Bipolar Spectrum* (Ferrari et al., manu
 | `17_manuscript_figures.py` | revised manuscript figures | 
 | `19_report_tables.py` | supplementary tables |
 
-### Stage 3 — replication and external validation (Symone cohort)
+### Stage 3: replication and external validation (Symone cohort)
 
 | Script | Produces | 
 |---|---|
