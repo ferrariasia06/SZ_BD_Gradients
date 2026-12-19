@@ -1,0 +1,71 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the paper."
+title: "SZ_BD_Gradients: analysis code for cortical gradients across the schizophrenia-bipolar spectrum"
+version: "1.0.0"
+date-released: "2026-12-18"
+license: MIT
+repository-code: "https://github.com/ferrariasia06/SZ_BD_Gradients"
+authors:
+  - family-names: Ferrari
+    given-names: Asia
+  - family-names: Wan
+    given-names: Bin
+  - family-names: Kabbeck
+    given-names: Judith
+  - family-names: Saberi
+    given-names: Amin
+  - family-names: Kaiser
+    given-names: Stefan
+  - family-names: Kebets
+    given-names: Valeria
+  - family-names: Moreau
+    given-names: Clara
+  - family-names: Thompson
+    given-names: Paul M.
+  - family-names: Van Erp
+    given-names: Theo G.M.
+  - family-names: Turner
+    given-names: Jessica A.
+  - family-names: Yeo
+    given-names: B.T. Thomas
+  - family-names: Bernhardt
+    given-names: Boris C.
+  - family-names: Valk
+    given-names: Sofie L.
+  - family-names: Kirschner
+    given-names: Matthias
+preferred-citation:
+  type: article
+  title: "Categorical and Dimensional Alterations Along Two Principal Cortical Gradient Axes Across the Schizophrenia–Bipolar Spectrum"
+  authors:
+    - family-names: Ferrari
+      given-names: Asia
+    - family-names: Wan
+      given-names: Bin
+    - family-names: Kabbeck
+      given-names: Judith
+    - family-names: Saberi
+      given-names: Amin
+    - family-names: Kaiser
+      given-names: Stefan
+    - family-names: Kebets
+      given-names: Valeria
+    - family-names: Moreau
+      given-names: Clara
+    - family-names: Thompson
+      given-names: Paul M.
+    - family-names: Van Erp
+      given-names: Theo G.M.
+    - family-names: Turner
+      given-names: Jessica A.
+    - family-names: Yeo
+      given-names: B.T. Thomas
+    - family-names: Bernhardt
+      given-names: Boris C.
+    - family-names: Valk
+      given-names: Sofie L.
+    - family-names: Kirschner
+      given-names: Matthias
+  journal: "Schizophrenia Bulletin"
+  year: 2026
+  notes: "Manuscript SZBLTN-ART-26-0483, under revision. Update volume, pages and DOI on acceptance."
