@@ -24,7 +24,7 @@ Gradient Axes Across the Schizophrenia–Bipolar Spectrum* (Ferrari et al., manu
 ### Stage 1 — discovery analysis (UCLA CNP)
 
 | Script | Produces |
-|---|---|---|
+|---|---|
 | `00_gradients.py` | aligned gradient tables, HC reference map, Procrustes disparity, scree plot | 
 | `01_motion_qc.py` | FD and DVARS by group, exclusion screens at 0.15–0.50 mm |
 | `02_demographics.py` | Table 1 (demographics, medication, HAM-D, YMRS) | 
@@ -38,7 +38,7 @@ Gradient Axes Across the Schizophrenia–Bipolar Spectrum* (Ferrari et al., manu
 ### Stage 2 — PLS-C 
 
 | Script | Produces | 
-|---|---|---|
+|---|---|
 | `plsc_core.py` | PLS-C engine: SVD, fold-safe residualisation, sign alignment | 
 | `plsc_bridge.py` | exposes `plsc_core` under the names `07_si_pls.py` expects | 
 | `10_plsc_omnibus.py` | permutation omnibus on the first singular value, all LVs against their own null | 
@@ -50,7 +50,7 @@ Gradient Axes Across the Schizophrenia–Bipolar Spectrum* (Ferrari et al., manu
 ### Stage 3 — replication and external validation (Symone cohort)
 
 | Script | Produces | 
-|---|---|---|
+|---|---|
 | `19_discover.py` | cohort layout survey | 
 | `20_qc.py` | framewise displacement after respiratory band-stop filter, threshold screen | 
 | `21_connectivity.py` | parcellated timeseries and connectivity matrices | 
